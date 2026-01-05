@@ -61,8 +61,6 @@ This Python script submits molecules, polls for results, and saves predictions t
 ## ⚠️ Important Notes
 
 - **Rate Limiting**: The SwissTargetPrediction server may block or throttle frequent requests. The script includes a 2-second delay between submissions—**do not remove it**.
-- **Session Warm-up**: Before running the script, **manually visit [https://www.swisstargetprediction.ch/](https://www.swisstargetprediction.ch/)** in your browser. This helps initialize cookies/session (some users report 403 errors without this step).
-- **Job Limits**: The web server may only accept ~50 jobs per session. For large-scale screening, split your SMILES into chunks and add longer delays.
 - **Organism Support**: Default is `"Homo_sapiens"`. Supported values include:
   - `"Homo_sapiens"`
   - `"Mus_musculus"`
@@ -74,7 +72,7 @@ This Python script submits molecules, polls for results, and saves predictions t
 
 | Target              | Common name     | Uniprot ID | ChEMBL ID   | Target Class       | Probability* | Known actives (3D/2D) | input_smiles               |
 |---------------------|------------------|------------|-------------|--------------------|--------------|------------------------|----------------------------|
-| Cyclooxygenase-1    | PTGS1           | P23219     | CHEMBL2737  | Enzyme             | 0.92         | 3D: 0.78 / 2D: 0.85   | CC(=O)OC1=CC=CC=C1C(=O)O   |
+| Cyclooxygenase-1    | PTGS1           | P23219     | CHEMBL221  | Oxidoreductase             | 0.756002348928         | 3 / 2   | CC(=O)OC1=CC=CC=C1C(=O)O   |
 
 ---
 

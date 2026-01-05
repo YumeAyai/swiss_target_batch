@@ -61,8 +61,6 @@
 ## ⚠️ 重要注意事项
 
 - **请求频率限制**：SwissTargetPrediction 服务器可能对高频请求进行限流或封禁。脚本中已加入 2 秒提交间隔——**请勿移除**。
-- **会话预热**：首次运行前，**请先在浏览器中手动访问 [https://www.swisstargetprediction.ch/](https://www.swisstargetprediction.ch/)**。这有助于初始化 Cookie 或会话（部分用户反馈不这样做会返回 403 错误）。
-- **任务数量限制**：服务器可能单次最多接受约 50 个任务。如需大规模筛选，请将 SMILES 分批处理，并增加等待时间。
 - **物种支持**：默认为 `"Homo_sapiens"`（人）。支持的物种包括：
   - `"Homo_sapiens"`（人）
   - `"Mus_musculus"`（小鼠）
@@ -74,7 +72,7 @@
 
 | Target            | Common name | Uniprot ID | ChEMBL ID   | Target Class | Probability* | Known actives (3D/2D) | input_smiles               |
 |-------------------|-------------|------------|-------------|--------------|--------------|------------------------|----------------------------|
-| Cyclooxygenase-1  | PTGS1       | P23219     | CHEMBL2737  | Enzyme       | 0.92         | 3D: 0.78 / 2D: 0.85   | CC(=O)OC1=CC=CC=C1C(=O)O   |
+| Cyclooxygenase-1    | PTGS1           | P23219     | CHEMBL221  | Oxidoreductase             | 0.756002348928         | 3 / 2   | CC(=O)OC1=CC=CC=C1C(=O)O   |
 
 ---
 
