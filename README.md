@@ -1,3 +1,5 @@
+
+
 # SwissTargetPrediction Batch Client
 
 [English](README.md) | [中文](README_zh.md)
@@ -38,7 +40,7 @@ This Python script submits molecules, polls for results, and saves predictions t
 1. **Clone or download this repository**
 2. **Install dependencies**
    ```bash
-   pip install -r requirements.txt
+   pip install requests pandas lxml html5lib
    ```
 3. **Run the script**
    ```python
